@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Empire</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body{
+height:100vh;
+color:white;
+overflow:hidden;
+}
+
+.hero{
+
+position:relative;
+height:100vh;
+width:100vw;
+
+background-image:url("NewYorkSpookyGrowthDeskTop_Background.png");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+
+}
+
+.overlay{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(
+to bottom,
+rgba(0,0,0,0.35),
+rgba(0,0,0,0.6)
+);
+}
+
+.content{
+
+position:relative;
+z-index:2;
+text-align:center;
+max-width:900px;
+padding:40px;
+
+}
+
+h1{
+
+font-size:72px;
+letter-spacing:4px;
+font-weight:600;
+margin-bottom:20px;
+
+}
+
+.tagline{
+
+font-size:20px;
+opacity:.85;
+margin-bottom:40px;
+
+}
+
+.button{
+
+display:inline-block;
+padding:14px 36px;
+border:1px solid white;
+border-radius:40px;
+text-decoration:none;
+color:white;
+font-size:16px;
+transition:all .3s ease;
+
+}
+
+.button:hover{
+
+background:white;
+color:black;
+
+}
+
+.footer{
+
+position:absolute;
+bottom:25px;
+left:0;
+right:0;
+text-align:center;
+font-size:13px;
+opacity:.6;
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<section class="hero">
+
+<div class="overlay"></div>
+
+<div class="content">
+
+<h1>EMPIRE</h1>
+
+<p class="tagline">
+Empowering entrepreneurs through technology, discipline, and vision.
+</p>
+
+<a class="button" href="#">
+Enter
+</a>
+
+</div>
+
+<div class="footer">
+© 2026
+</div>
+
+</section>
+
+</body>
+
+</html>
